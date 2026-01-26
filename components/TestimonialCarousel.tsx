@@ -23,14 +23,12 @@ export default function TestimonialCarousel() {
 
             <motion.div
                 ref={containerRef}
-                className="flex cursor-grab active:cursor-grabbing overflow-x-auto no-scrollbar px-10 pb-20 pt-10 gap-8"
-                drag="x"
-                dragConstraints={{ right: 0, left: -1000 }}
+                className="flex overflow-x-auto no-scrollbar px-6 md:px-10 pb-20 pt-10 gap-6 md:gap-8 snap-x snap-mandatory"
             >
                 {TESTIMONIALS.map((t) => (
                     <motion.div
                         key={t.id}
-                        className={`min-w-[300px] md:min-w-[400px] bg-white text-brand-charcoal p-8 shadow-xl ${t.rotate} transform transition-transform hover:scale-105 hover:z-10 hover:rotate-0`}
+                        className={`min-w-[85vw] md:min-w-[400px] snap-center bg-white text-brand-charcoal p-6 md:p-8 shadow-xl ${t.rotate} transform transition-transform hover:scale-105 hover:z-10 hover:rotate-0`}
                         style={{
                             clipPath: "polygon(0% 0%, 100% 0%, 100% 98%, 98% 100%, 2% 100%, 0% 98%) border-box", // Subtle cut corners like a receipt
                             backgroundImage: "radial-gradient(#000000 1px, transparent 0)",
