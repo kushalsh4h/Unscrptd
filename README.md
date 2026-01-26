@@ -1,6 +1,25 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# UNSCRPTD - No Scripts. Just Vibes.
 
-## Getting Started
+![UNSCRPTD Vibe](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDdtY254Ymx4Ymx4Ymx4Ymx4Ymx4Ymx4Ymx4Ymx4/xT9IgzoKnwFNmISR8I/giphy.gif)
+
+> A high-energy, premium cafe experience website built with Next.js 14, Tailwind CSS, and Framer Motion.
+
+## ⚡️ The Vibe
+
+UNSCRPTD is not your average quiet cafe. It's raw, authentic, and energetic. This digital experience mirrors that physical space using:
+*   **Scroll-linked Animations**: A massive logo parallax effect on the hero section.
+*   **Micro-interactions**: Hover tilts, magnetic buttons, and smooth state transitions.
+*   **Raw Aesthetic**: Sticker-style mixed with premium typography (Syne & Space Grotesk).
+
+## 🛠️ Tech Stack
+
+*   **Framework**: [Next.js 14](https://nextjs.org/) (App Router)
+*   **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+*   **Animation**: [Framer Motion](https://www.framer.com/motion/)
+*   **Icons**: [Lucide React](https://lucide.dev/)
+*   **Smooth Scroll**: [Lenis](https://lenis.studiofreight.com/)
+
+## 🚀 Getting Started
 
 First, run the development server:
 
@@ -10,27 +29,36 @@ npm run dev
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📂 Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+├── app/                  # Next.js App Router pages
+│   ├── layout.tsx        # Root layout with fonts & smooth scroll wrapper
+│   └── page.tsx          # Main landing page assembly
+├── components/           # React Components
+│   ├── HeroCanvas.tsx    # Scroll-linked logo animation
+│   ├── MenuGrid.tsx      # Bento-box style menu with tabs
+│   ├── EventsTicker.tsx  # Infinite marquee scroller
+│   ├── TestimonialCarousel.tsx # Draggable receipt-style carousel
+│   └── LocationFooter.tsx # Footer with Google Maps embed
+└── public/               # Static assets
+```
 
-## Learn More
+## 🎨 Customization
 
-To learn more about Next.js, take a look at the following resources:
+### Colors & Fonts
+The design system is configured in `app/globals.css`.
+*   **Fonts**: 'Syne' (Headings) and 'Space Grotesk' (Body) are loaded via `next/font/google`.
+*   **Colors**: Custom brand colors (`--brand-red`, `--brand-cream`, etc.) are defined in the CSS variables.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Content
+*   **Menu Items**: Edit `components/MenuGrid.tsx` to change food/drink items.
+*   **Events**: Update the scrolling marquee text in `components/EventsTicker.tsx`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📄 License
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is open source and available under the [MIT License](LICENSE).
