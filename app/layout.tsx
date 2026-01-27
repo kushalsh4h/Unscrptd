@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   description: "A high-energy, premium cafe experience.",
 };
 
-import SmoothScroll from "@/components/SmoothScroll"; // Add import
+import SmoothScroll from "@/components/SmoothScroll";
 
 // ...
 

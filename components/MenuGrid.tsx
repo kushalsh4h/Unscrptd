@@ -7,7 +7,7 @@ import { Coffee, Utensils } from 'lucide-react';
 
 const EATS = [
     { id: 1, name: "Magic Shrooms", price: "₹450", desc: "Fried mushroom patty, creamy mushrooms, truffle aioli, brioche.", span: "md:col-span-2 md:row-span-2", color: "bg-orange-100" },
-    { id: 2, name: "Burnt Butter Hummus", price: "₹330", desc: "Silky hummus, nutty caramelized burnt butter, ragi chips.", span: "md:col-span-1 md:row-span-1", color: "bg-yellow-100" },
+    { id: 2, name: "Burnt Butter Hummus", price: "₹330", desc: "Silky hummus, nutty caramelized burnt butter, ragi chips.", span: "md:col-span-2 md:row-span-1", color: "bg-yellow-100" },
     { id: 3, name: "Truffle Parm Fries", price: "₹340", desc: "House fries, truffle oil, parmesan snow.", span: "md:col-span-1 md:row-span-2", color: "bg-red-100" },
     { id: 4, name: "The Unscrptd Mousse", price: "₹350", desc: "Callebaut dark chocolate, olive oil, sea salt.", span: "md:col-span-2 md:row-span-1", color: "bg-stone-200" },
 ];
