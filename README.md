@@ -1,64 +1,42 @@
-# UNSCRPTD - No Scripts. Just Vibes.
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg"><img src="docs/banner-light.svg" width="100%" alt="Unscrptd"></picture>
 
-![UNSCRPTD Vibe](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDdtY254Ymx4Ymx4Ymx4Ymx4Ymx4Ymx4Ymx4Ymx4/xT9IgzoKnwFNmISR8I/giphy.gif)
+A one-page website for a cafe in Malad, Mumbai. The place is loud and a bit chaotic, so the site is too: big type, strong colour and motion tied to your scroll.
 
-> A high-energy, premium cafe experience website built with Next.js 14, Tailwind CSS, and Framer Motion.
+**Built with** Next.js 16, React 19, TypeScript, Tailwind CSS 4, Framer Motion, Lenis
 
-## ⚡️ The Vibe
+<img src="docs/hero.jpg" width="100%" alt="Unscrptd hero section with the cafe name on a deep red background">
 
-UNSCRPTD is not your average quiet cafe. It's raw, authentic, and energetic. This digital experience mirrors that physical space using:
-*   **Scroll-linked Animations**: A massive logo parallax effect on the hero section.
-*   **Micro-interactions**: Hover tilts, magnetic buttons, and smooth state transitions.
-*   **Raw Aesthetic**: Sticker-style mixed with premium typography (Syne & Space Grotesk).
+<img src="docs/menu.jpg" width="49%" alt="Menu section"> <img src="docs/reviews.jpg" width="49%" alt="Reviews styled as paper receipts">
 
-## 🛠️ Tech Stack
+## What's on the page
 
-*   **Framework**: [Next.js 14](https://nextjs.org/) (App Router)
-*   **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
-*   **Animation**: [Framer Motion](https://www.framer.com/motion/)
-*   **Icons**: [Lucide React](https://lucide.dev/)
-*   **Smooth Scroll**: [Lenis](https://lenis.studiofreight.com/)
+- **Loader** that counts up to 100%, then slides away
+- **Hero** where the logo starts 15 times its size and shrinks into place as you scroll
+- **Menu** that switches between Eats and Sips
+- **Events** under an endless marquee
+- **Reviews** laid out as tilted paper receipts
+- **Find us** with a map, address and directions
 
-## 🚀 Getting Started
+## Run it locally
 
-First, run the development server:
+You need Node.js 20.9 or newer.
 
 ```bash
+git clone https://github.com/kushalsh4h/Unscrptd.git
+cd Unscrptd
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-## 📂 Project Structure
+## Where to change things
 
-```
-├── app/                  # Next.js App Router pages
-│   ├── layout.tsx        # Root layout with fonts & smooth scroll wrapper
-│   └── page.tsx          # Main landing page assembly
-├── components/           # React Components
-│   ├── HeroCanvas.tsx    # Scroll-linked logo animation
-│   ├── MenuGrid.tsx      # Bento-box style menu with tabs
-│   ├── EventsTicker.tsx  # Infinite marquee scroller
-│   ├── TestimonialCarousel.tsx # Draggable receipt-style carousel
-│   └── LocationFooter.tsx # Footer with Google Maps embed
-└── public/               # Static assets
-```
-
-## 🎨 Customization
-
-### Colors & Fonts
-The design system is configured in `app/globals.css`.
-*   **Fonts**: 'Syne' (Headings) and 'Space Grotesk' (Body) are loaded via `next/font/google`.
-*   **Colors**: Custom brand colors (`--brand-red`, `--brand-cream`, etc.) are defined in the CSS variables.
-
-### Content
-*   **Menu Items**: Edit `components/MenuGrid.tsx` to change food/drink items.
-*   **Events**: Update the scrolling marquee text in `components/EventsTicker.tsx`.
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
+| To change | Edit |
+|---|---|
+| Menu items and prices | `components/MenuGrid.tsx` |
+| Events and marquee text | `components/EventsTicker.tsx` |
+| Reviews | `components/TestimonialCarousel.tsx` |
+| Address, map and links | `components/LocationFooter.tsx` |
+| Brand colours | `app/globals.css` |
+| Fonts (Syne and Space Grotesk) | `app/layout.tsx` |
